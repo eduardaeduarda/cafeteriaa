@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Pagamento - Le Petit Café</title>
+  <style>
+    body {
+      background-color: #fdf6ec;
+      font-family: 'Georgia', serif;
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+      color: #5a4a3f;
+    }
+
+    h1 {
+      text-align: center;
+      color: #c8a165;
+      font-size: 2.2em;
+      margin-bottom: 30px;
+    }
+
+    .box {
+      background-color: #fffaf2;
+      border: 1px solid #e3d5b8;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 25px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .box h2 {
+      margin-top: 0;
+      color: #a67c52;
+      font-size: 1.3em;
+      margin-bottom: 15px;
+    }
+
+    .pedido-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 10px;
+    }
+
+    input[type="radio"],
+    input[type="text"],
+    input[type="datetime-local"] {
+      margin-bottom: 10px;
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #d8cbb2;
+      border-radius: 5px;
+      background-color: #fff;
+    }
+
+    .qr-code {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .qr-code img {
+      max-width: 150px;
+    }
+
+    .confirmacao {
+      background-color: #e3d5b8;
+      padding: 15px;
+      border-radius: 8px;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #c8a165;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #b88f4f;
+    }
+  </style>
+</head>
+<body>
+  <h1>Finalizar Pedido</h1>
+
+  <!-- Resumo do Pedido -->
+  <div class="box">
+    <h2>Itens Selecionados</h2>
+    <div class="pedido-item"><span>2x Croissant</span><span>R$20</span></div>
+    <div class="pedido-item"><span>1x Café au Lait</span><span>R$12</span></div>
+    <div class="pedido-item"><span>1x Tartelette de Frutas</span><span>R$15</span></div>
+    <hr>
+    <div class="pedido-item"><strong>Total</strong><strong>R$47</strong></div>
+  </div>
+
+  <!-- Formas de Pagamento -->
+  <div class="box">
+    <h2>Forma de Pagamento</h2>
+    <label><input type="radio" name="pagamento" value="pix" checked> Pix</label>
+    <div class="qr-code">
+      <p>Escaneie o QR Code abaixo para pagar:</p>
+      <img src="qrcode-pix.png" alt="QR Code Pix">
+    </div>
+
+    <label><input type="radio" name="pagamento" value="cartao"> Cartão de Crédito/Débito</label>
+    <div>
+      <input type="text" placeholder="Número do cartão">
+      <input type="text" placeholder="Validade (MM/AA)">
+      <input type="text" placeholder="CVV">
+    </div>
+
+    <label><input type="radio" name="pagamento" value="dinheiro"> Dinheiro na Retirada</label>
+  </div>
+
+  <!-- Horário de Retirada -->
+  <div class="box">
+    <h2>Agendar Retirada</h2>
+    <label for="horario">Escolha o horário:</label>
+    <input type="datetime-local" id="horario" name="horario">
+  </div>
+
+  <!-- Botão Final -->
+  <button onclick="document.getElementById('mensagem').style.display='block'">Confirmar Pedido</button>
+
+  <!-- Mensagem Final -->
+  <div id="mensagem" class="confirmacao" style="display:none;">
+    Muito obrigada, Maria! Seu pedido foi confirmado.  
+    Retire às <strong>13:30</strong> no endereço:  
+    <br><br>
+    <em>Rua das Flores, 123 – Curitiba</em>
+  </div>
+</body>
+</html>

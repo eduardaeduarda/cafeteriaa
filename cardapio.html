@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cardápio - Le Petit Café</title>
+  <style>
+    body {
+      background-color: #fdf6ec;
+      font-family: 'Georgia', serif;
+      color: #5a4a3f;
+      padding: 20px;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    .logo {
+      max-width: 180px;
+      display: block;
+      margin: 0 auto 20px;
+    }
+
+    h1 {
+      text-align: center;
+      color: #c8a165;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+    }
+
+    .item {
+      background-color: #fffaf2;
+      border: 1px solid #e3d5b8;
+      border-radius: 10px;
+      padding: 15px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    }
+
+    .item h3 {
+      margin: 0 0 10px;
+      color: #a67c52;
+    }
+
+    .item p {
+      margin: 0 0 10px;
+      font-weight: bold;
+    }
+
+    .item input[type="number"] {
+      width: 60px;
+      padding: 5px;
+      border: 1px solid #d8cbb2;
+      border-radius: 5px;
+      background-color: #fff;
+    }
+
+    .submit-btn {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .submit-btn button {
+      background-color: #c8a165;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 5px;
+      font-size: 1em;
+      cursor: pointer;
+    }
+
+    .submit-btn button:hover {
+      background-color: #b88f4f;
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.png" alt="Logo Le Petit Café" class="logo">
+  <h1>Cardápio</h1>
+
+  <form action="pagamento.html" method="POST">
+    <!-- Cafés -->
+    <div class="item">
+      <h3>Espresso</h3>
+      <p>R$8</p>
+      <label>Quantidade:</label>
+      <input type="number" name="espresso" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Café au Lait</h3>
+      <p>R$12</p>
+      <label>Quantidade:</label>
+      <input type="number" name="cafeaulait" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Cappuccino</h3>
+      <p>R$14</p>
+      <label>Quantidade:</label>
+      <input type="number" name="cappuccino" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Mocha</h3>
+      <p>R$15</p>
+      <label>Quantidade:</label>
+      <input type="number" name="mocha" min="0" value="0">
+    </div>
+
+    <!-- Viennoiseries -->
+    <div class="item">
+      <h3>Croissant</h3>
+      <p>R$10</p>
+      <label>Quantidade:</label>
+      <input type="number" name="croissant" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Pain au Chocolat</h3>
+      <p>R$12</p>
+      <label>Quantidade:</label>
+      <input type="number" name="painauchocolat" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Brioche</h3>
+      <p>R$10</p>
+      <label>Quantidade:</label>
+      <input type="number" name="brioche" min="0" value="0">
+    </div>
+
+    <!-- Doces Franceses -->
+    <div class="item">
+      <h3>Madeleine</h3>
+      <p>R$8</p>
+      <label>Quantidade:</label>
+      <input type="number" name="madeleine" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Tartelette de Frutas</h3>
+      <p>R$15</p>
+      <label>Quantidade:</label>
+      <input type="number" name="tartelette" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Éclair</h3>
+      <p>R$12</p>
+      <label>Quantidade:</label>
+      <input type="number" name="eclair" min="0" value="0">
+    </div>
+
+    <!-- Bebidas Frias -->
+    <div class="item">
+      <h3>Chá Gelado Artesanal</h3>
+      <p>R$10</p>
+      <label>Quantidade:</label>
+      <input type="number" name="cha" min="0" value="0">
+    </div>
+
+    <div class="item">
+      <h3>Limonada com Lavanda</h3>
+      <p>R$14</p>
+      <label>Quantidade:</label>
+      <input type="number" name="limonada" min="0" value="0">
+    </div>
+
+    <!-- Botão de envio -->
+    <div class="submit-btn">
+      <button type="submit">Finalizar Pedido</button>
+    </div>
+  </form>
+</body>
+</html>
